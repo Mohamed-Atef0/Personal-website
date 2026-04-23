@@ -7,6 +7,10 @@ The goal of this project is to build a landing page that looks great on
 different screen sizes and follows the design specifications provided
 by Frontend Mentor.
 
+## 🚀 Live Demo
+
+https://mohamed-atef0.github.io/Personal-website/
+
 ## 🛠️ Technologies Used
 
 - HTML
